@@ -1,0 +1,22 @@
+[
+  {
+    "id": "seed-1",
+    "name": "Sarah Jenkins",
+    "email": "s.jenkins@recruit-tech.io",
+    "company": "Apex Tech Talent",
+    "subject": "Exciting Role: Junior Full-Stack Engineer",
+    "message": "Hey Alex! I came across your portfolio and was absolutely blown away by the Gemini AI integration and SMTP delivery simulator. Your grasp of end-to-end full-stack development is exactly what our clients are seeking. Let's set up a brief sync next week!",
+    "isPublic": true,
+    "timestamp": "2026-06-25T05:52:44.859Z"
+  },
+  {
+    "id": "seed-2",
+    "name": "Marcus Aurelius",
+    "email": "marcus@engineering-meta.com",
+    "company": "Meta Platforms Inc.",
+    "subject": "Technical Interview Invitation",
+    "message": "The modular structure of your TaskMaster AI and CollabSpace Canvas projects shows an exceptionally strong foundation in TypeScript and system state management. Truly impressive intern work.",
+    "isPublic": true,
+    "timestamp": "2026-06-24T05:52:44.861Z"
+  }
+]

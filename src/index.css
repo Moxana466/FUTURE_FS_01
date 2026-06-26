@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+
+  /* Custom high-fidelity brand colors */
+  --color-brand-50: #f4f6fa;
+  --color-brand-100: #e9ecf4;
+  --color-brand-200: #cdd6e7;
+  --color-brand-300: #a2b4d4;
+  --color-brand-400: #718ebd;
+  --color-brand-500: #4f6da1;
+  --color-brand-600: #3d5483;
+  --color-brand-700: #32446a;
+  --color-brand-800: #2c3959;
+  --color-brand-900: #29324d;
+  --color-brand-950: #1b2031;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased selection:bg-brand-100 selection:text-brand-900;
+  }
+}
+
+/* Custom fade-in and smooth scroll utility classes */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+.glow-effect {
+  position: relative;
+}
+.glow-effect::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 20px rgba(79, 109, 161, 0.15);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.glow-effect:hover::after {
+  opacity: 1;
+}
+

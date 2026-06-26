@@ -1,0 +1,6 @@
+{
+  "name": "Professional Portfolio",
+  "description": "A high-fidelity professional developer portfolio featuring an interactive resume, project showcase, recruiter messages center, contact logs, and a server-side Gemini-powered Career AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
