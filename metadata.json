@@ -1,0 +1,6 @@
+{
+  "name": "Savor Artisan Bakery & Cafe",
+  "description": "A premium, professional business website and pitch platform for Savor Artisan Bakery & Cafe, featuring menu catalogs, instant booking, and client pitching frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
