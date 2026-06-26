@@ -1,0 +1,6 @@
+{
+  "name": "Client Lead CRM",
+  "description": "A Client Lead Management System (Mini CRM) to capture leads from website contact forms, track status (new, contacted, converted), add notes, and view analytics in a secure dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
